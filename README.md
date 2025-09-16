@@ -27,3 +27,14 @@ This version introduces a structured backend using FastAPI + Groq LLM and a visu
 | Auth & DB    | Supabase (mock OTP), localStorage                  |
 | Deployment   | GitHub Pages (frontend), Render (backend)          |
 
+
+## Documentation
+
+Comprehensive documentation with examples is available in `docs/`:
+
+- Quickstart and usage overview: `docs/README.md`
+- Python module reference: `docs/reference/`
+- FastAPI endpoints: `docs/api/fastapi_bridge.md`
+
+Open `docs/README.md` to get started.
+
